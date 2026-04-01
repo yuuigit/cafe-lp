@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "ORIGIN Coffee · Specialty Coffee Roasters",
+  title: "ORIGIN Coffee · スペシャルティコーヒーロースターズ",
   description:
-    "Specialty coffee roasters sourcing exceptional beans from around the world. Single-origin, seasonal, and crafted with intention. Visit us in Tokyo.",
+    "世界中から厳選したシングルオリジン豆を直接仕入れ、スモールバッチで自家焙煎するスペシャルティコーヒーロースターズ。下北沢にて営業中。",
 };
 
 export default function RootLayout({
@@ -13,7 +13,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="h-full">
+    <html lang="ja" className="h-full">
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );

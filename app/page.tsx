@@ -18,84 +18,91 @@ function useReveal() {
 /* ── data ──────────────────────────────────────── */
 const menuItems = [
   {
-    category: "ESPRESSO",
-    name: "Black Origin",
-    desc: "Single-origin espresso from Yirgacheffe, Ethiopia. Bright, floral, with notes of jasmine and bergamot.",
+    category: "エスプレッソ",
+    name: "ブラックオリジン",
+    desc: "エチオピア・イルガチェフェのシングルオリジンエスプレッソ。明るく、フローラルで、ジャスミンとベルガモットの香り。",
     price: "¥650",
-    tag: "Signature",
+    tag: "シグネチャー",
   },
   {
-    category: "FILTER",
-    name: "Pour Over",
-    desc: "Slow-brewed with precision. Seasonal single-origin rotating every four weeks, highlighting terroir.",
+    category: "フィルター",
+    name: "ポアオーバー",
+    desc: "精密に抽出するスロードリップ。4週間ごとにシーズナルシングルオリジンが変わり、産地のテロワールを表現します。",
     price: "¥780",
-    tag: "Seasonal",
+    tag: "季節限定",
   },
   {
-    category: "MILK",
-    name: "Cortado",
-    desc: "Equal parts espresso and warm oat milk. Balanced, silky, and precise — the way we love it.",
+    category: "ミルク",
+    name: "コルタード",
+    desc: "エスプレッソとオーツミルクを等量合わせた一杯。バランスよく、なめらかで、正確——私たちの好きな飲み方です。",
     price: "¥720",
-    tag: "Favourite",
+    tag: "人気",
   },
   {
-    category: "COLD",
-    name: "Cold Brew Tonic",
-    desc: "18-hour cold brew over fever-tree tonic with a lemon peel. Effervescent and bold.",
+    category: "コールド",
+    name: "コールドブリュートニック",
+    desc: "18時間低温抽出のコールドブリューをトニックウォーターで割り、レモンピールを添えました。爽やかで力強い一杯。",
     price: "¥850",
-    tag: "Summer",
+    tag: "夏季",
   },
   {
-    category: "FOOD",
-    name: "Sourdough Toast",
-    desc: "House-baked sourdough, cultured butter, Maldon sea salt. Simple and honest.",
+    category: "フード",
+    name: "サワードウトースト",
+    desc: "自家製サワードウ、発酵バター、マルドン海塩。シンプルで誠実な一品。",
     price: "¥520",
-    tag: "Baked Daily",
+    tag: "毎日焼きたて",
   },
   {
-    category: "FOOD",
-    name: "Banana Walnut Cake",
-    desc: "Moist, dense, and naturally sweetened. Pairs perfectly with any of our espresso drinks.",
+    category: "フード",
+    name: "バナナウォルナットケーキ",
+    desc: "しっとりと密度があり、自然な甘みのケーキ。エスプレッソドリンクとの相性は抜群です。",
     price: "¥480",
-    tag: "House Made",
+    tag: "自家製",
   },
 ];
 
 const values = [
   {
     num: "01",
-    title: "Direct Trade",
-    desc: "We work directly with farmers in Ethiopia, Colombia, and Guatemala — paying above fair-trade prices and visiting farms annually.",
+    title: "ダイレクトトレード",
+    desc: "エチオピア、コロンビア、グアテマラの農家と直接取引しています。フェアトレード以上の価格を支払い、毎年農園を訪問します。",
   },
   {
     num: "02",
-    title: "Small Batch Roasting",
-    desc: "Every batch is roasted in-house on a 5kg drum roaster. We roast to order, ensuring peak freshness in every cup.",
+    title: "スモールバッチ焙煎",
+    desc: "すべてのバッチを5kgドラム焙煎機で自家焙煎。受注後に焙煎することで、常に最高の鮮度をお届けします。",
   },
   {
     num: "03",
-    title: "Precision Brewing",
-    desc: "We use calibrated scales, temperature control, and timed extraction across every brew method. Consistency is craft.",
+    title: "精密な抽出",
+    desc: "すべての抽出方法において、校正済みのスケール、温度管理、タイマー計測を実施しています。一貫性こそが、技術です。",
   },
 ];
 
 const faqs = [
   {
-    q: "Do you offer beans to take home?",
-    a: "Yes — all our seasonal roasts are available in 150g and 250g bags at the counter. We also offer a monthly subscription through our online shop.",
+    q: "豆のお持ち帰りはできますか？",
+    a: "はい。すべてのシーズナルロースト豆を150gと250gの袋でカウンターにてご購入いただけます。オンラインショップでは月額サブスクリプションもご用意しています。",
   },
   {
-    q: "Is there Wi-Fi available?",
-    a: "We intentionally don't offer Wi-Fi. We designed ORIGIN as a space for presence — conversations, books, and good coffee.",
+    q: "Wi-Fiはありますか？",
+    a: "意図的にWi-Fiを提供していません。ORIGINは「今、この瞬間」のための空間として設計しています——会話、本、そして良いコーヒーのために。",
   },
   {
-    q: "Do you accept reservations?",
-    a: "We're walk-in only during the day. For private events or cuppings, please reach out via our contact form below.",
+    q: "予約はできますか？",
+    a: "昼間はウォークインのみです。プライベートイベントやカッピングについては、下記のお問い合わせフォームよりご連絡ください。",
   },
   {
-    q: "Are there plant-based milk options?",
-    a: "We stock oat, almond, and soy milk at no additional charge. We recommend oat with our espresso-based drinks.",
+    q: "植物性ミルクはありますか？",
+    a: "オーツ、アーモンド、豆乳をご用意しており、追加料金はかかりません。エスプレッソ系ドリンクにはオーツミルクをおすすめしています。",
   },
+];
+
+const navItems = [
+  { label: "メニュー", href: "#menu" },
+  { label: "ストーリー", href: "#story" },
+  { label: "こだわり", href: "#values" },
+  { label: "アクセス", href: "#visit" },
 ];
 
 /* ── component ─────────────────────────────────── */
@@ -125,14 +132,14 @@ export default function CafeLp() {
             ORIGIN
           </a>
           <nav className="hidden md:flex items-center gap-10 text-xs tracking-[0.18em] text-muted uppercase">
-            {["Menu", "Story", "Values", "Visit"].map((item) => (
-              <a key={item} href={`#${item.toLowerCase()}`} className="link-hover hover:text-cream transition-colors">
-                {item}
+            {navItems.map((item) => (
+              <a key={item.label} href={item.href} className="link-hover hover:text-cream transition-colors">
+                {item.label}
               </a>
             ))}
           </nav>
           <a href="#visit" className="hidden md:inline-block btn-outline text-xs px-6 py-2.5 rounded-none">
-            Find Us
+            場所を見る
           </a>
           {/* mobile */}
           <button className="md:hidden p-2 flex flex-col gap-1.5" onClick={() => setMenuOpen(!menuOpen)} aria-label="menu">
@@ -143,10 +150,10 @@ export default function CafeLp() {
         </div>
         {menuOpen && (
           <div className="md:hidden bg-[#0d0a07]/95 border-t border-[#c8a96e]/10 px-6 py-6 flex flex-col gap-5 text-xs tracking-[0.2em] uppercase text-muted">
-            {["Menu", "Story", "Values", "Visit"].map((item) => (
-              <a key={item} href={`#${item.toLowerCase()}`} onClick={() => setMenuOpen(false)} className="hover:text-cream transition-colors">{item}</a>
+            {navItems.map((item) => (
+              <a key={item.label} href={item.href} onClick={() => setMenuOpen(false)} className="hover:text-cream transition-colors">{item.label}</a>
             ))}
-            <a href="#visit" onClick={() => setMenuOpen(false)} className="btn-outline text-center py-3 mt-2">Find Us</a>
+            <a href="#visit" onClick={() => setMenuOpen(false)} className="btn-outline text-center py-3 mt-2">場所を見る</a>
           </div>
         )}
       </header>
@@ -162,31 +169,30 @@ export default function CafeLp() {
 
         <div className="relative z-10 text-center px-6 max-w-5xl mx-auto">
           <p className="tag mb-8 inline-block" style={{ animationDelay: "0.2s" }}>
-            Specialty Coffee · Tokyo
+            スペシャルティコーヒー · 東京
           </p>
 
           {/* headline — word reveal */}
           <h1 className="font-display text-[clamp(3rem,10vw,9rem)] leading-none tracking-tight text-cream mb-8">
-            <span className="word-reveal"><span style={{ animationDelay: "0.1s" }}>Rooted&nbsp;</span></span>
-            <em className="word-reveal text-gold italic"><span style={{ animationDelay: "0.25s" }}>in&nbsp;</span></em>
+            <span className="word-reveal"><span style={{ animationDelay: "0.1s" }}>原点に、</span></span>
             <br />
-            <span className="word-reveal"><span style={{ animationDelay: "0.4s" }}>Origin.</span></span>
+            <em className="word-reveal text-gold italic"><span style={{ animationDelay: "0.3s" }}>根ざす。</span></em>
           </h1>
 
           <p className="text-muted text-sm md:text-base tracking-wider leading-relaxed max-w-lg mx-auto word-reveal">
             <span style={{ animationDelay: "0.6s" }}>
-              Single-origin beans, direct trade, small-batch roasted.<br className="hidden sm:block" />
-              We source from farms we know by name.
+              シングルオリジン豆、ダイレクトトレード、スモールバッチロースト。<br className="hidden sm:block" />
+              名前を知る農園から、丁寧に仕入れています。
             </span>
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center mt-10 word-reveal">
             <span style={{ animationDelay: "0.75s" }} className="contents">
               <a href="#menu" className="btn-solid px-8 py-3.5 text-xs rounded-none">
-                Explore Menu
+                メニューを見る
               </a>
               <a href="#story" className="btn-outline px-8 py-3.5 text-xs rounded-none">
-                Our Story
+                私たちについて
               </a>
             </span>
           </div>
@@ -204,7 +210,7 @@ export default function CafeLp() {
       {/* ═══ INTRO STRIP ═══════════════════════════ */}
       <section className="bg-dark-2 py-6 border-y border-[#c8a96e]/10 overflow-hidden">
         <div className="flex gap-16 items-center justify-center flex-wrap px-8 text-[0.65rem] tracking-[0.3em] uppercase text-muted">
-          {["Direct Trade Sourcing", "·", "Small Batch Roasted", "·", "Seasonal Single-Origin", "·", "Open Daily 8am–6pm", "·", "Shimokitazawa, Tokyo"].map((t, i) => (
+          {["ダイレクトトレード", "·", "スモールバッチ焙煎", "·", "シーズナルシングルオリジン", "·", "毎日営業 8時〜18時", "·", "下北沢、東京"].map((t, i) => (
             <span key={i} className={t === "·" ? "text-[#c8a96e]/30 hidden md:block" : ""}>{t}</span>
           ))}
         </div>
@@ -227,36 +233,33 @@ export default function CafeLp() {
               <div className="absolute bottom-4 right-4 w-8 h-8 border-b border-r border-[#c8a96e]/30" />
             </div>
             {/* caption */}
-            <p className="text-muted text-xs tracking-wider mt-4 text-right">Yirgacheffe, Ethiopia — 2024 Harvest</p>
+            <p className="text-muted text-xs tracking-wider mt-4 text-right">イルガチェフェ、エチオピア — 2024年収穫</p>
           </div>
 
           {/* right: text */}
           <div>
-            <p className="tag mb-6 reveal">Our Story</p>
+            <p className="tag mb-6 reveal">私たちのストーリー</p>
             <h2 className="font-display text-4xl md:text-5xl lg:text-6xl leading-tight text-cream mb-8 reveal">
-              Coffee that<br />
-              <em className="italic text-gold">remembers</em><br />
-              where it came from.
+              コーヒーが<br />
+              <em className="italic text-gold">生まれた場所</em>を、<br />
+              カップの中に。
             </h2>
             <div className="space-y-5 text-muted text-sm leading-relaxed reveal">
               <p>
-                ORIGIN was founded in 2019 with one conviction: that the story of a coffee bean —
-                the soil, the farmer, the altitude — should be present in every cup.
+                ORIGINは2019年、一つの信念のもとに創業しました。コーヒー豆の物語——土壌、農家、標高——が、すべてのカップに宿るべきだという確信です。
               </p>
               <p>
-                We travel to source. We roast in small batches. We serve with intention.
-                Not as a performance, but because we genuinely believe it makes a difference you can taste.
+                私たちは生産地へ足を運び、少量ずつ焙煎し、意識を持って提供します。それはパフォーマンスではなく、味の違いを生み出すと、心から信じているからです。
               </p>
               <p>
-                Our café in Shimokitazawa is a space designed for slowness. No Wi-Fi. No rush.
-                Just coffee that asks you to pay attention.
+                下北沢のカフェは、ゆっくりとした時間のために設計された空間です。Wi-Fiはありません。急ぐ必要もありません。ただ、注意を払う価値のあるコーヒーがあります。
               </p>
             </div>
             <div className="mt-10 flex gap-10 reveal">
               {[
-                { num: "2019", label: "Founded" },
-                { num: "12+", label: "Farm Partners" },
-                { num: "4", label: "Origins Rotating" },
+                { num: "2019", label: "創業" },
+                { num: "12+", label: "農園パートナー" },
+                { num: "4", label: "産地ローテーション" },
               ].map((s) => (
                 <div key={s.label}>
                   <div className="font-display text-3xl text-gold">{s.num}</div>
@@ -272,9 +275,9 @@ export default function CafeLp() {
       <section className="py-28 md:py-36 bg-dark-3" id="menu">
         <div className="max-w-6xl mx-auto px-6 md:px-10">
           <div className="text-center mb-16">
-            <p className="tag mb-5 reveal">What We Serve</p>
+            <p className="tag mb-5 reveal">ご提供メニュー</p>
             <h2 className="font-display text-4xl md:text-5xl text-cream reveal">
-              The Menu
+              メニュー
             </h2>
             <div className="gold-line mx-auto mt-5 reveal" />
           </div>
@@ -292,7 +295,7 @@ export default function CafeLp() {
             ))}
           </div>
           <p className="text-center text-muted text-xs tracking-wider mt-8 reveal">
-            Menu changes seasonally. Ask us about today&apos;s filter offering.
+            メニューは季節ごとに変わります。本日のフィルターコーヒーはスタッフにお尋ねください。
           </p>
         </div>
       </section>
@@ -301,10 +304,10 @@ export default function CafeLp() {
       <section className="py-28 md:py-36 bg-dark" id="values">
         <div className="max-w-6xl mx-auto px-6 md:px-10">
           <div className="mb-16">
-            <p className="tag mb-5 reveal">How We Work</p>
+            <p className="tag mb-5 reveal">私たちのあり方</p>
             <h2 className="font-display text-4xl md:text-5xl text-cream reveal">
-              Three commitments<br />
-              <em className="italic text-gold">we never compromise.</em>
+              妥協しない、<br />
+              <em className="italic text-gold">三つの約束。</em>
             </h2>
           </div>
           <div className="grid md:grid-cols-3 gap-12 md:gap-16">
@@ -325,10 +328,10 @@ export default function CafeLp() {
         <div className="max-w-3xl mx-auto px-6 text-center reveal">
           <div className="font-display text-5xl text-[#c8a96e]/20 mb-4">&ldquo;</div>
           <blockquote className="font-display text-2xl md:text-3xl italic text-cream/80 leading-relaxed">
-            Good coffee doesn&apos;t need to be complicated.
-            It needs to be cared for.
+            良いコーヒーは、複雑である必要はありません。<br />
+            大切にされる必要があるのです。
           </blockquote>
-          <p className="text-muted text-xs tracking-[0.2em] uppercase mt-6">— Founder, ORIGIN Coffee</p>
+          <p className="text-muted text-xs tracking-[0.2em] uppercase mt-6">— ファウンダー、ORIGIN Coffee</p>
         </div>
       </section>
 
@@ -336,17 +339,17 @@ export default function CafeLp() {
       <section className="py-28 bg-dark">
         <div className="max-w-6xl mx-auto px-6 md:px-10">
           <div className="flex items-center justify-between mb-10 reveal">
-            <h2 className="font-display text-3xl text-cream">From the Café</h2>
+            <h2 className="font-display text-3xl text-cream">カフェから</h2>
             <a href="#" className="link-hover text-xs tracking-[0.2em] uppercase text-muted hover:text-gold transition-colors">
               Instagram ↗
             </a>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-2">
             {[
-              { label: "Morning Light", sub: "Shimokitazawa" },
-              { label: "The Pour", sub: "Ethiopia Yirgacheffe" },
-              { label: "Cortado", sub: "Our Favourite" },
-              { label: "Farm Visit", sub: "Guatemala, 2024" },
+              { label: "朝の光", sub: "下北沢" },
+              { label: "注ぐ瞬間", sub: "エチオピア・イルガチェフェ" },
+              { label: "コルタード", sub: "お気に入りの一杯" },
+              { label: "農園訪問", sub: "グアテマラ、2024年" },
             ].map((item, i) => (
               <div key={i} className={`img-zoom aspect-square bg-gradient-to-br from-[#2c1a0e] to-[#0d0a07] relative reveal reveal-delay-${i + 1}`}>
                 <div className="inner absolute inset-0 flex flex-col items-center justify-center gap-2">
@@ -363,9 +366,9 @@ export default function CafeLp() {
       <section className="py-28 bg-dark-3">
         <div className="max-w-2xl mx-auto px-6">
           <div className="text-center mb-14">
-            <p className="tag mb-5 reveal">Questions</p>
+            <p className="tag mb-5 reveal">よくある質問</p>
             <h2 className="font-display text-4xl text-cream reveal">
-              Good to Know
+              知っておきたいこと
             </h2>
             <div className="gold-line mx-auto mt-5 reveal" />
           </div>
@@ -388,17 +391,17 @@ export default function CafeLp() {
         <div className="max-w-6xl mx-auto px-6 md:px-10 grid md:grid-cols-2 gap-16">
           {/* info */}
           <div>
-            <p className="tag mb-6 reveal">Find Us</p>
+            <p className="tag mb-6 reveal">アクセス</p>
             <h2 className="font-display text-4xl md:text-5xl text-cream mb-10 reveal">
-              Come in.<br />
-              <em className="italic text-gold">Stay a while.</em>
+              ぜひ、お越しください。<br />
+              <em className="italic text-gold">ゆっくりとどうぞ。</em>
             </h2>
             <dl className="space-y-6 text-sm reveal">
               {[
-                { label: "Address", value: "2-XX-XX Shimokitazawa, Setagaya-ku, Tokyo" },
-                { label: "Hours", value: "Monday – Friday  8:00 – 18:00\nSaturday – Sunday  9:00 – 19:00" },
-                { label: "Closed", value: "Third Tuesday of each month" },
-                { label: "Access", value: "Shimokitazawa Station (Odakyu / Keio Inokashira Line), 4 min walk" },
+                { label: "住所", value: "東京都世田谷区下北沢2-XX-XX" },
+                { label: "営業時間", value: "月曜日〜金曜日  8:00〜18:00\n土曜日・日曜日  9:00〜19:00" },
+                { label: "定休日", value: "毎月第3火曜日" },
+                { label: "アクセス", value: "下北沢駅（小田急線 / 京王井の頭線）より徒歩4分" },
               ].map((item) => (
                 <div key={item.label} className="flex gap-8">
                   <dt className="w-20 text-muted shrink-0 tracking-wider text-xs uppercase pt-0.5">{item.label}</dt>
@@ -410,14 +413,14 @@ export default function CafeLp() {
 
           {/* contact */}
           <div className="reveal">
-            <p className="tag mb-6">Private Events & Enquiries</p>
+            <p className="tag mb-6">プライベートイベント・お問い合わせ</p>
             <p className="text-muted text-sm leading-relaxed mb-8">
-              Interested in a private cupping, wholesale enquiry, or just want to say hello? We&apos;d love to hear from you.
+              プライベートカッピング、卸売のご相談、またはただご挨拶でも、お気軽にご連絡ください。
             </p>
             <form className="space-y-5" onSubmit={(e) => e.preventDefault()}>
               {[
-                { id: "name", label: "Name", type: "text", placeholder: "Your name" },
-                { id: "email", label: "Email", type: "email", placeholder: "your@email.com" },
+                { id: "name", label: "お名前", type: "text", placeholder: "山田 太郎" },
+                { id: "email", label: "メールアドレス", type: "email", placeholder: "your@email.com" },
               ].map((f) => (
                 <div key={f.id}>
                   <label htmlFor={f.id} className="block text-[0.65rem] tracking-[0.2em] uppercase text-muted mb-2">
@@ -436,19 +439,19 @@ export default function CafeLp() {
               ))}
               <div>
                 <label htmlFor="message" className="block text-[0.65rem] tracking-[0.2em] uppercase text-muted mb-2">
-                  Message
+                  メッセージ
                 </label>
                 <textarea
                   id="message"
                   rows={4}
-                  placeholder="Tell us what you have in mind."
+                  placeholder="お気軽にご記入ください。"
                   value={form.message}
                   onChange={handleChange}
                   className="w-full bg-transparent border border-[#c8a96e]/20 px-4 py-3 text-sm text-cream/80 placeholder:text-muted/40 focus:outline-none focus:border-[#c8a96e]/60 transition-colors rounded-none resize-none"
                 />
               </div>
               <button type="submit" className="btn-solid w-full py-4 text-xs rounded-none mt-2">
-                Send Message
+                送信する
               </button>
             </form>
           </div>
@@ -461,17 +464,18 @@ export default function CafeLp() {
           <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
             <div>
               <p className="font-display text-2xl tracking-[0.3em] text-cream">ORIGIN</p>
-              <p className="text-muted text-xs tracking-wider mt-1">Specialty Coffee Roasters · Shimokitazawa, Tokyo</p>
+              <p className="text-muted text-xs tracking-wider mt-1">スペシャルティコーヒーロースターズ · 下北沢、東京</p>
             </div>
             <nav className="flex flex-wrap gap-8 text-[0.65rem] tracking-[0.2em] uppercase text-muted">
-              {["Menu", "Story", "Values", "Visit", "Instagram"].map((item) => (
-                <a key={item} href="#" className="link-hover hover:text-gold transition-colors">{item}</a>
+              {navItems.map((item) => (
+                <a key={item.label} href={item.href} className="link-hover hover:text-gold transition-colors">{item.label}</a>
               ))}
+              <a href="#" className="link-hover hover:text-gold transition-colors">Instagram</a>
             </nav>
           </div>
           <div className="border-t border-[#c8a96e]/8 mt-10 pt-8 flex flex-col md:flex-row justify-between items-center gap-3 text-[0.65rem] tracking-wider text-muted">
             <p>© 2026 ORIGIN Coffee. All rights reserved.</p>
-            <p>Roasted with intention · Served with care</p>
+            <p>丁寧に焙煎し、心を込めてお届けします</p>
           </div>
         </div>
       </footer>
